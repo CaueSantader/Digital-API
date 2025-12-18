@@ -1,0 +1,6 @@
+@API.Digital_HostAddress = http://localhost:5261
+
+GET {{API.Digital_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
